@@ -1,0 +1,8 @@
+# docker compose up --build
+
+services:
+  pipeline:
+    build: .
+    volumes:
+      - ./database:/app/database       # local database and logs
+      - ./logs:/app/logs   
